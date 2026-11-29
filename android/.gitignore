@@ -1,0 +1,17 @@
+# Gradle / build outputs
+.gradle/
+build/
+app/build/
+out/
+
+# Local SDK path (per-machine)
+local.properties
+
+# APKs / bundles (build them locally; the deliverable APK is shared separately)
+*.apk
+*.aab
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
