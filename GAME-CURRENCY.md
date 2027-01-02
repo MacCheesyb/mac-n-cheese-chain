@@ -1,0 +1,51 @@
+# R0NI as Emberwick Vale's main currency
+
+Decision by Mac, 2027-01-01. Prototype only — no live network,
+no real value. Nothing here is a promise of value or return.
+
+## Direction
+
+R0NI is incorporated into Emberwick Vale (the scavenger-hunt
+game) as the main in-game currency, under an **earn-and-spend
+only** model:
+
+- Free to play. No entry fee.
+- Players earn R0NI by solving clues and completing hunts.
+- Players spend R0NI in-game (hints, cosmetics, and similar).
+- No cash-out, no player-funded prize pool.
+
+Entry-fee/prize and sponsor-funded models were considered and
+not chosen for now. Any future paid model requires legal review
+first (Oregon's material-degree chance test; identical hunt and
+deterministic scoring remain locked design rules).
+
+## Why
+
+- First real utility loop for R0NI: play -> earn -> spend ->
+  govern. 1 milli-R0NI = 1 vote-unit, so players who earn
+  become voters; the player base and holder base converge.
+- The 0.001 smallest denomination suits game-scale amounts.
+- Game rewards are a concrete, capped emission path: issuance
+  only under a governance-approved reward budget. No privileged
+  minter (see the ACE mint-authority lesson); the wallet code
+  has no mint path today and that stays true unless governance
+  votes a capped policy in the open.
+
+## Proposed reward scale (not yet decided)
+
+- 1 R0NI per solved clue (perfect 10-clue hunt = 10 R0NI).
+- +5 R0NI completion bonus for finishing all 10 clues.
+- Hints cost 2 R0NI each.
+- Wrong answers cost score only, not currency.
+
+## Governance sequencing (decided 2027-01-01)
+
+1. **10B max-supply proposal first** ("Choose max supply",
+   options 1B / 10B / 100B, quorum 10,000 R0NI) — drafted,
+   ready to file; filing is a signed `gov-propose` transaction.
+2. **Post-quantum hybrid adoption proposal second** — adoption
+   and tiered policy decided by token-weighted vote, because
+   people involved in decisions have a vote. Ballot: tiered
+   adoption / full adoption / design note only / reject.
+   Prototype: `pq-hybrid/` (Ed25519 + ML-DSA-44, both
+   signatures required, 256-bit `R0NI2-` addresses, tx v3).
