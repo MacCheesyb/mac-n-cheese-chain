@@ -74,3 +74,18 @@ Solving clues is the mining. Issuance model:
 - Each hunt round closes as a block: winners, payouts, and the
   round hash go into a public emission ledger anyone can audit
   against the voted cap.
+
+## Points -> R0NI conversion (adopted by Mac, 2027-01-01)
+
+Points stay the scoreboard; R0NI is the payout.
+
+- Exchange rate: **20 points = 1 R0NI**.
+- Solved clue: 100 points = **5 R0NI**.
+- Time bonus: up to 50 points per clue = up to **2.5 R0NI**
+  extra for a fast solve, same rate.
+- Completion bonus: **+25 R0NI** for finishing all 10 clues.
+- Wrong answer: -10 points, **no currency loss**.
+- Perfect fast hunt: 1,500 points = 75 R0NI from clues and
+  time bonuses, +25 completion = **100 R0NI even**.
+- Payouts still come only from the capped, governance-approved
+  season pool; the conversion does not change the cap.
