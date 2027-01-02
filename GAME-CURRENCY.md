@@ -31,12 +31,16 @@ deterministic scoring remain locked design rules).
   has no mint path today and that stays true unless governance
   votes a capped policy in the open.
 
-## Proposed reward scale (not yet decided)
+## Reward scale (chosen by Mac, 2027-01-01)
 
-- 1 R0NI per solved clue (perfect 10-clue hunt = 10 R0NI).
-- +5 R0NI completion bonus for finishing all 10 clues.
-- Hints cost 2 R0NI each.
+- 5 R0NI per solved clue.
+- +25 R0NI completion bonus for finishing all 10 clues
+  (perfect hunt = 75 R0NI).
+- Hints cost 10 R0NI each.
 - Wrong answers cost score only, not currency.
+- Season reward budget is capped by governance vote; at this
+  scale 1,000 perfect hunts pay 75,000 R0NI against the
+  100,000 genesis supply, so the cap matters.
 
 ## Governance sequencing (decided 2027-01-01)
 
