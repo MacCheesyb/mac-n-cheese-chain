@@ -53,3 +53,24 @@ deterministic scoring remain locked design rules).
    adoption / full adoption / design note only / reject.
    Prototype: `pq-hybrid/` (Ed25519 + ML-DSA-44, both
    signatures required, 256-bit `R0NI2-` addresses, tx v3).
+
+## Mining: proof-of-play (adopted by Mac, 2027-01-01)
+
+Solving clues is the mining. Issuance model:
+
+- Each solved clue / completed hunt issues R0NI from the capped,
+  governance-approved season pool at the reward scale above.
+- On a station solve, the player's device runs a tiny
+  EvoHash-11 nonce search (phone-light, fixed small difficulty)
+  so the player literally mines a block fragment. The server
+  validates the answer first: hashing alone earns nothing.
+  Skill gates issuance; the hash is ceremony and anti-spam.
+- No real proof-of-work: it would drain phone batteries,
+  centralize to the biggest hardware, and break the
+  identical-hunt fairness rule. Proof-of-skill keeps mining
+  tied to the hunt everyone plays on equal footing.
+- Anti-bot: server-validated answers, one reward per account
+  per hunt round, rate limits, season cap.
+- Each hunt round closes as a block: winners, payouts, and the
+  round hash go into a public emission ledger anyone can audit
+  against the voted cap.
